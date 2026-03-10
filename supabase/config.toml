@@ -1,0 +1,4 @@
+project_id = "wxktajevvrwfkkmyfqrb"
+
+[functions.send-verification-code]
+verify_jwt = false
